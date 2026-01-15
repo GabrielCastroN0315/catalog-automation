@@ -46,7 +46,7 @@ pyautogui.press("tab") # ir para o campo de senha
 pyautogui.write("Hashtag@123") # escrever a senha
 pyautogui.press("tab") # ir para o botão de entrar
 pyautogui.press("enter") # apertar o botão de entrar
-time.sleep(2)
+time.sleep(4)
 
 
 # passo 3: Abrir a base de dados
